@@ -1,0 +1,5 @@
+# Project ini menggunakan Python Standard Library (Built-in)
+# Tidak ada dependensi eksternal yang wajib diinstall.
+
+# Runtime environment:
+python>=3.8
