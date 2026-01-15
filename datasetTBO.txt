@@ -1,0 +1,60 @@
+PS (Predikat – Subjek)
+1.	Sasur bungkul jaja uli ento.
+2.	Slae ukud siap selem ento.
+3.	Seket diri panitia lomba ento.
+4.	Satus katik panyengker umah ento.
+5.	Slae ijas biu batu ento.
+PSKet (Keterangan Waktu)
+6.	Seket diri pemedek ento ibi puan.
+7.	Sasur bungkul taluh ento rahina puniki.
+8.	Slae ukud be ento tuni peteng.
+9.	Telung atus tiban warsa kayu ento tahun lalu.
+10.	Slae ijas biu ento mangkin.
+PSKet (Keterangan Tempat)
+11.	Slae ukud celeng ento ring tegalan.
+12.	Satak bungkul piring ento ring dapur.
+13.	Seket diri krama ento ring bale banjar.
+14.	Siu katik tiing penjor ento ring umah.
+15.	Slae ijas biu ento ring pasar.
+PSPel (Pelengkap Nominal / Frasa)
+16.	Seket diri panitia ento ane ngelah rasa tanggung jawab.
+17.	Sasur bungkul jaja ento ane merasa manis.
+18.	Slae ukud sampi ento ane seger.
+19.	Samas katih kayu ento ane lantang.
+20.	Slae ijas biu ento ane luung.
+PSKet (Keterangan Cara / Keadaan)
+21.	Seket diri peserta ento ane tertib.
+22.	Samas bungkul gelas ento ane resik.
+23.	Slae ukud bebek ento ane gelem.
+24.	Limolas katik kayu ento ane katos.
+25.	Slae ijas biu ento ane wayah.
+PSKet (Keterangan Keadaan – “sane…”)
+26.	Seket diri krama ento sane rawuh.
+27.	Samas bungkul buah ento sane becik.
+28.	Slae ukud sampi ento sane seger.
+29.	Duang asa katik tiing ento sane kaanggen.
+30.	Slae ijas biu ento sane sampun laku.
+PS + NumP (Variasi Bilangan)
+31.	Slae diri peserta ento.
+32.	Domas ukud itik ento.
+33.	Satak bungkul telur ento.
+34.	Seket katik besi ento.
+35.	Satak ijas biu ento.
+PSKet (Keterangan Frekuensi)
+36.	Seket diri pemedek ento biasane rawuh.
+37.	Sasur bungkul canang ento saben rahina.
+38.	Slae ukud sampi ento sai pesu.
+39.	Dasa katik kayu ento kaanggen malih pisan.
+40.	Slae ijas biu ento kaadol saben minggu.
+PSKet (Keterangan Batasan / Penegasan)
+41.	Seket diri panitia ento kemanten.
+42.	Domas bungkul buah ento sane kadata.
+43.	Slae ukud sampi ento sane kaaksama.
+44.	Samas katik tiing ento sane kaanggen.
+45.	Slae ijas biu ento sane kacatet.
+PSKet (Gabungan Waktu + Tempat)
+46.	Seket diri krama ento ring bale banjar mangkin.
+47.	Sasur bungkul buah ento ring pasar rahina puniki.
+48.	Slae ukud sampi ento ring tegalan tuni peteng.
+49.	Telung dasa tiban warsa kayu ento ring jumah.
+50.	Slae ijas biu ento ring pasar mangkin.
